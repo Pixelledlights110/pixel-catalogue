@@ -1,4 +1,8 @@
 {
+  "Starter's Pack": {
+    "url": "/collections/starters-pack",
+    "children": {}
+  },
   "LED controllers": {
     "url": "/collections/led-controllers",
     "children": {
@@ -797,6 +801,10 @@
           },
           "Shinotic Road Ceilling Controller": {
             "url": "/collections/shinotic-road-ceilling-controller",
+            "children": {}
+          },
+          "Smart Half Circle Controller": {
+            "url": "/collections/smart-half-circle-controller",
             "children": {}
           }
         }
